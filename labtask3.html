@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Registration Form</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#eef2f5;
+    padding:30px;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+fieldset{
+    width:330px;
+    padding:20px;
+    border:2px solid gray;
+    border-radius:8px;
+    background:white;
+}
+
+legend{
+    font-weight:bold;
+}
+
+label{
+    display:inline-block;
+    width:110px;
+    margin:10px 0;
+    vertical-align:top;
+}
+
+input[type=text],
+input[type=password],
+input[type=email],
+input[type=url],
+select{
+    width:150px;
+    padding:5px;
+}
+
+textarea{
+    width:100%;
+    height:80px;
+    margin-top:10px;
+    resize:none;
+}
+
+.address{
+    margin-top:15px;
+}
+
+.address select{
+    width:48%;
+}
+
+.address input{
+    width:100%;
+    margin-top:10px;
+}
+
+button{
+    margin-top:20px;
+    background:#2b63d9;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#1b4fb5;
+}
+
+.account{
+    width:300px;
+    padding:20px;
+    
+
+    background-image:url("2fc9aae8be8f6db10e52f7e15bfdd771.jpg");
+    background-size:cover;
+    background-repeat:no-repeat;
+    background-position:center;
+    
+}
+
+
+.account label{
+    display:inline-block;
+    width:100px;
+}
+
+.account input{
+    margin-bottom:6px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>Registration Form</h2>
+
+<div class="container">
+
+<fieldset>
+<legend>General Information</legend>
+
+<label>First Name</label>
+<input type="text"><br><br>
+
+<label>Last Name</label>
+<input type="text"><br><br>
+
+<label>Gender</label>
+<input type="radio" name="g">Male
+<input type="radio" name="g">Female
+<br><br>
+
+<label>Father's Name</label>
+<input type="text">
+<input type="file"><br><br>
+
+<label>Mother's Name</label>
+<input type="text"><br><br>
+
+<label>Blood Group</label>
+<select>
+<option>A+</option>
+<option>A-</option>
+<option>B+</option>
+<option>B-</option>
+<option>AB+</option>
+<option>AB-</option>
+<option>O+</option>
+<option>O-</option>
+</select>
+<br><br>
+
+<label>Religion</label>
+<select>
+<option>Islam</option>
+<option>Hindu</option>
+<option>Christian</option>
+<option>Buddhist</option>
+</select>
+
+</fieldset>
+
+<fieldset>
+
+<legend>Contact Information</legend>
+
+<label>Email</label>
+<input type="email"><br><br>
+
+<label>Phone</label>
+<input type="text"><br><br>
+
+<label>Website</label>
+<input type="url"><br><br>
+<label>Address</label>
+
+<fieldset class="address">
+<legend>Present Address</legend>
+
+<select>
+<option>Bangladesh</option>
+<option>India</option>
+</select>
+
+<select>
+<option>Dhaka</option>
+<option>Rajshahi</option>
+<option>Khulna</option>
+</select>
+
+<br><br>
+
+<textarea placeholder="Road/Street/City"></textarea>
+
+<input type="text" placeholder="Post Code">
+
+</fieldset>
+
+</fieldset>
+
+<fieldset class="account">
+
+<legend>Account Information</legend>
+
+<label>Username</label>
+<input type="text"><br><br>
+
+<label>Password</label>
+<input type="password"><br><br>
+
+<label>Confirm Password</label>
+<input type="password"><br><br>
+<button class="button" type="submit">Register</button>
+
+
+
+</fieldset>
+
+
+
+</div>
+
+
+</body>
+</html>
